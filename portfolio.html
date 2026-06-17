@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destivor OS | The Architect</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="command-center">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="brand">
+                <h2>DESTIVOR OS</h2>
+                <p>System V 4.0</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Command Grid</a></li>
+                <li><a href="portfolio.html" class="active">The Architect</a></li>
+                <li><a href="arsenal.html">Resource Arsenal</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard-grid portfolio-grid">
+            
+            <!-- SECTION 1: ABOUT -->
+            <section class="panel profile-header" id="about">
+                <h2>Abhijeet Singh</h2>
+                <p class="subtitle">Software Engineer | Machine Learning | Creator</p>
+                <p class="bio">B.Tech Computer Science Engineering student at Jaypee University of Engineering and Technology. I bridge the gap between intelligent algorithms and impactful user interfaces, combining a strong foundation in Data Structures and Algorithms with a relentless drive for high-performance execution.</p>
+            </section>
+
+            <!-- SECTION 2: PROJECTS & EXPERIENCE -->
+            <section class="panel" id="projects">
+                <div class="panel-header"><h3>Active Deployments (Projects)</h3></div>
+                
+                <div class="dossier-item">
+                    <h4>Web Development Intern | SkillCraft Technology</h4>
+                    <p>Engineered responsive web applications and refined front-end architectures using HTML, CSS, and modern JavaScript frameworks to deliver optimal user experiences.</p>
+                </div>
+                
+                <div class="dossier-item">
+                    <h4>AI vs Human Text Detection System</h4>
+                    <p>Developed core models utilizing advanced Transformer architectures (BERT, RoBERTa, DistilBERT) to systematically classify, analyze, and detect synthetic text generation.</p>
+                </div>
+
+                <div class="dossier-item">
+                    <h4>Destivor Ecosystem</h4>
+                    <p>Founded and scaled a digital brand focused on universal self-growth, mindset, and physical conditioning, utilizing advanced video editing workflows (InShot, CapCut) to architect content for a growing audience.</p>
+                </div>
+            </section>
+
+            <!-- SECTION 3: CONTACT (The missing requirement) -->
+           
+<section class="panel" id="contact">
+    <div class="panel-header"><h3>Secure Channel (Contact)</h3></div>
+    <form class="contact-form" id="portfolio-contact-form">
+        <div class="contact-grid-layout">
+            <div class="input-group">
+                <label for="contact-name">Designation / Name</label>
+                <input type="text" id="contact-name" placeholder="Enter your name" required>
+            </div>
+            <div class="input-group">
+                <label for="contact-email">Transmission Origin (Email)</label>
+                <input type="email" id="contact-email" placeholder="agent@domain.com" required>
+            </div>
+        </div>
+        <div class="input-group full-width-input">
+            <label for="contact-message">Directive (Message)</label>
+            <textarea id="contact-message" placeholder="Initiate communication protocol..." rows="4" required></textarea>
+        </div>
+        <button type="submit" class="action-btn">TRANSMIT MESSAGE</button>
+        
+        <!-- Hidden Success Message -->
+        <p id="contact-status" style="color: var(--accent-gold); margin-top: 15px; font-weight: 600; text-align: center; display: none;">
+            Transmission Sent Successfully!
+        </p>
+    </form>
+</section>
+
+        </main>
+    </div>
+</body>
+</html>

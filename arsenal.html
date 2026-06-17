@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destivor OS | Resource Arsenal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="command-center">
+        <nav class="sidebar">
+            <div class="brand">
+                <h2>DESTIVOR OS</h2>
+                <p>System V 4.0</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Command Grid</a></li>
+                <li><a href="portfolio.html">The Architect</a></li>
+                <li><a href="arsenal.html" class="active">Resource Arsenal</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard-grid arsenal-grid">
+            <section class="panel full-width">
+                <div class="panel-header">
+                    <h3>High-Performance Arsenal</h3>
+                    
+                    <div class="arsenal-controls">
+                        <div class="filter-group">
+                            <button class="filter-btn active" data-category="all">All Modules</button>
+                            <button class="filter-btn" data-category="tech">Tech</button>
+                            <button class="filter-btn" data-category="mindset">Mindset</button>
+                            <button class="filter-btn" data-category="fitness">Fitness</button>
+                        </div>
+                        <select id="sort-select" class="sort-dropdown">
+                            <option value="default">Sort By: Default</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Rating: Highest First</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="product-container" class="product-grid">
+                    </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

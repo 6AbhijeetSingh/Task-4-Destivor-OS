@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destivor OS | Command Grid</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="command-center">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="brand">
+                <h2>DESTIVOR OS</h2>
+                <p>System V 4.0</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Command Grid</a></li>
+                <li><a href="portfolio.html">The Architect</a></li>
+                <li><a href="arsenal.html">Resource Arsenal</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard-grid">
+            <!-- Panel 1: Initialize Protocol -->
+            <section class="panel form-panel">
+                <div class="panel-header">
+                    <h3>Initialize Protocol</h3>
+                    <span class="status-dot"></span>
+                </div>
+                <form id="protocol-form">
+                    <div class="input-group">
+                        <label for="agent-email">Subject ID</label>
+                        <input type="text" id="agent-email" placeholder="agent@destivor.os">
+                        <span class="error-msg" id="email-error"></span>
+                    </div>
+                    <div class="input-group">
+                        <label for="task-name">Protocol Directive</label>
+                        <input type="text" id="task-name" placeholder="e.g., Deep Work Block">
+                        <span class="error-msg" id="task-error"></span>
+                    </div>
+                    <button type="submit" class="action-btn">EXECUTE DIRECTIVE</button>
+                </form>
+            </section>
+
+            <!-- Panel 2: Active Tasks (Powered by Local Storage) -->
+            <section class="panel task-panel">
+                <div class="panel-header">
+                    <h3>Active Augmentation</h3>
+                </div>
+                <!-- This is intentionally left empty so script.js can inject saved tasks -->
+                <ul id="task-list" class="task-list">
+                </ul>
+            </section>
+
+            <!-- Panel 3: Interactive Carousel -->
+            <section class="panel carousel-panel">
+                <div class="panel-header">
+                    <h3>Core Protocols</h3>
+                </div>
+                <div class="carousel-container">
+                    <div class="slide active">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1000&auto=format&fit=crop" alt="Physical Conditioning">
+                        <div class="slide-overlay"><h4>Phase 1: Physical Conditioning</h4></div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1000&auto=format&fit=crop" alt="Mental Calibration">
+                        <div class="slide-overlay"><h4>Phase 2: Mental Calibration</h4></div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&w=1000&auto=format&fit=crop" alt="Brand Architecture">
+                        <div class="slide-overlay"><h4>Phase 3: Brand Architecture</h4></div>
+                    </div>
+                    <button class="carousel-nav prev" id="prev-btn">&#10094;</button>
+                    <button class="carousel-nav next" id="next-btn">&#10095;</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Panel 4: Real-time API Fetch -->
+            <section class="panel api-panel">
+                <div class="panel-header">
+                    <h3>Daily Directive</h3>
+                    <span class="live-badge">LIVE</span>
+                </div>
+                <div class="quote-box">
+                    <p id="api-quote">Establishing connection to mainframe...</p>
+                    <p id="api-author" class="author-text"></p>
+                </div>
+                <button id="fetch-quote-btn" class="secondary-btn">FETCH OVERRIDE</button>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
